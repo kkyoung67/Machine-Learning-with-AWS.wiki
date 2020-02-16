@@ -16,6 +16,14 @@ https://www.packtpub.com/big-data-and-business-intelligence/beginning-machine-le
     Chapter 5: Section5: Using Speech with the Chatbot --> 2020/02/16    
     Chapter 6 : Section6: Analyzing Images with Computer Vision    
    
+### Hands-on environment
+    Step 1: AWS CLI download, install, setup (> aws configure), confirm (> aws --version)   
+    Step 2: Anaconda download, install, setup virtual environment (> conda create -n awsenv),     
+                  activate the env (> activate awsenv), install boto3 (> conda install boto3),    
+                  and confirm (> python --version)   
+    Step 3: Source file download, customize, and test   
+                  i.e.) (awsenv) PS C:\Users\KY>cd OreillyMedia\Begining_ML_with_AWS
+                        (awsenv) PS C:\Users\KY\OreillyMedia\Begining_ML_with_AWS> python detect_dominant_languages_KY.py   
    
 ### Overview
 #### Beginning Machine Learning with AWS
