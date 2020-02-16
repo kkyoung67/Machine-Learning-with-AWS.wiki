@@ -24,7 +24,10 @@ https://www.packtpub.com/big-data-and-business-intelligence/beginning-machine-le
     Step 3: Source file download, customize, and test   
                   i.e.) (awsenv) PS C:\Users\KY>cd OreillyMedia\Begining_ML_with_AWS
                         (awsenv) PS C:\Users\KY\OreillyMedia\Begining_ML_with_AWS> python detect_dominant_languages_KY.py   
-   
+    Step 4: PyCharm download, install, setup
+                  Project Directoty: C:\Users\KY\PycharmProjects\Begining_ML_with_AWS    
+                  Project Interpreter와 Virtual Env를 awsenv 로 설정
+
 ### Overview
 #### Beginning Machine Learning with AWS
     Jeffrey Jackovich, Kesha Williams, Et al
