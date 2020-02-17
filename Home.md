@@ -17,16 +17,16 @@ https://www.packtpub.com/big-data-and-business-intelligence/beginning-machine-le
     Chapter 6 : Section6: Analyzing Images with Computer Vision    
    
 ### Hands-on environment
-    Step 1: AWS CLI download, install, setup (> aws configure), confirm (> aws --version)   
-    Step 2: Anaconda download, install, setup virtual environment (> conda create -n awsenv),     
+    Step 1: AWS CLI - download, install, setup (> aws configure), confirm (> aws --version)   
+    Step 2: Anaconda - download, install, setup virtual environment (> conda create -n awsenv),     
                   activate the env (> activate awsenv), install boto3 (> conda install boto3),    
                   and confirm (> python --version)   
-    Step 3: Source file download, customize, and test   
-                  i.e.) (awsenv) PS C:\Users\KY>cd OreillyMedia\Begining_ML_with_AWS
-                        (awsenv) PS C:\Users\KY\OreillyMedia\Begining_ML_with_AWS> python detect_dominant_languages_KY.py   
+    Step 3: Zipped Source file - download to C:\Users\KY>cd OreillyMedia\Begining_ML_with_AWS
     Step 4: PyCharm download, install, setup
                   Project Directoty: C:\Users\KY\PycharmProjects\Begining_ML_with_AWS    
                   Project Interpreter와 Virtual Env를 awsenv 로 설정
+                  code and file directory 생성하고, 그 곳에 Step 3에서 다운로드한 zipped source file을 압축해제함.
+    Step 5: Customize Source Code: change Region name to "ap-northeast-2" for Seoul
 
 ### Overview
 #### Beginning Machine Learning with AWS
